@@ -1,0 +1,36 @@
+Stock valuation program using ratio analysis.
+
+Python program, that automatically downloads data of desired company/-s. 
+Then calculates Earnings, Sales, Cash Flows ratios. Finally, return result 
+as a table with all ratios and line plot of price-ratios
+
+General process:
+1. Input stock ticker (or tickers for multiple analysis)
+2. Program dowloads raw data
+3. Program proceeses raw data and calculate ratios
+4. Present and compare ratios with current market situation
+
+Data needed (Year-end data for 5 periods):
+1. Stock price (daily)
+2. EPS
+3. Cash Flow From operating activities per share
+4. Sales per share
+
+Expected output:
+Table
+		Earnings	Cash Flow	Sales
+1. Five-year 
+average price 	P/E		P/CF		P/S
+ratio
+
+2. Current 	EPS		CFPS		SPS
+value per share
+
+3. Growth rate (in %) - regression-based trend growth
+
+4. Expected stock = Price ratio * Current value * (1+Growth rate)
+price (final output)
+
+5. Deviation from market price
+
+Graphical representation of P/E, P/CF and P/S ratios, line plot for 5 years
