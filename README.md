@@ -141,8 +141,8 @@ stock-valuator/
 ## 👤 Author
 
 **Bogdan Plokhotnichenko**  
-BSc Accounting & Finance | MSc Finance (University of Pavia, 2026)  
-📍 Cyprus → Milan
+BSc Accounting & Finance (Cyprus International University, 2026) | admitted to MSc Finance (University of Pavia)
+📍 Cyprus
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![GitHub](https://img.shields.io/badge/GitHub-bogdan--pl13-181717?style=flat&logo=github&logoColor=white)](https://github.com/bogdan-pl13)
+[![GitHub](https://img.shields.io/badge/GitHub-bogdan--pl13-181717?style=flat&logo=github&logoColor=white)](https://github.com/bogdan-pl13)# stock-valuator
